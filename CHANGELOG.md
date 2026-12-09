@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Added support for Python 3.14 and 3.15
+
+### Removed
+- Removed support for Python 3.10
+
 ## [9.1.0] - 2025-09-15
 ### Added
 - Added support for a configurable timeout and retry spec, and raw response return for `JsonEndpoint`

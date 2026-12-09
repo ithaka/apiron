@@ -164,6 +164,7 @@ class TestJsonEndpoint:
         foo = apiron.JsonEndpoint(return_raw_response_object=True)
         assert foo.return_raw_response_object is True
 
+
 class TestStreamingEndpoint:
     def test_format_response(self):
         foo = apiron.StreamingEndpoint()
