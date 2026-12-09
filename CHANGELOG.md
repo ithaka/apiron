@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [9.2.0] - 2026-12-09
 ### Added
 - Added support for Python 3.14 and 3.15
 
@@ -220,3 +221,37 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial open source release of this package!
 - Documentation on use and development of this package
 - Code of conduct, contribution guide, and issue templates for contributors
+
+[Unreleased]: https://github.com/ithaka/apiron/compare/v9.2.0...HEAD
+[9.2.0]: https://github.com/ithaka/apiron/compare/v9.1.0...v9.2.0
+[9.1.0]: https://github.com/ithaka/apiron/compare/v9.0.0...v9.1.0
+[9.0.0]: https://github.com/ithaka/apiron/compare/v8.0.2...v9.0.0
+[8.0.2]: https://github.com/ithaka/apiron/compare/v8.0.1...v8.0.2
+[8.0.1]: https://github.com/ithaka/apiron/compare/v8.0.0-post.1...v8.0.1
+[8.0.0-post.1]: https://github.com/ithaka/apiron/compare/v8.0.0...v8.0.0-post.1
+[8.0.0]: https://github.com/ithaka/apiron/compare/v7.1.0-post.3...v8.0.0
+[7.1.0-post.3]: https://github.com/ithaka/apiron/compare/v7.1.0-post.2...v7.1.0-post.3
+[7.1.0-post.2]: https://github.com/ithaka/apiron/compare/v7.1.0-post.1...v7.1.0-post.2
+[7.1.0-post.1]: https://github.com/ithaka/apiron/compare/v7.1.0...v7.1.0-post.1
+[7.1.0]: https://github.com/ithaka/apiron/compare/v7.0.0...v7.1.0
+[7.0.0]: https://github.com/ithaka/apiron/compare/v6.1.0...v7.0.0
+[6.1.0]: https://github.com/ithaka/apiron/compare/v6.0.1...v6.1.0
+[6.0.1]: https://github.com/ithaka/apiron/compare/v6.0.0-post.1...v6.0.1
+[6.0.0-post.1]: https://github.com/ithaka/apiron/compare/v6.0.0...v6.0.0-post.1
+[6.0.0]: https://github.com/ithaka/apiron/compare/v5.1.0...v6.0.0
+[5.1.0]: https://github.com/ithaka/apiron/compare/v5.0.0...v5.1.0
+[5.0.0]: https://github.com/ithaka/apiron/compare/v4.2.0...v5.0.0
+[4.2.0]: https://github.com/ithaka/apiron/compare/v4.1.0...v4.2.0
+[4.1.0]: https://github.com/ithaka/apiron/compare/v4.0.0...v4.1.0
+[4.0.0]: https://github.com/ithaka/apiron/compare/v3.0.0...v4.0.0
+[3.0.0]: https://github.com/ithaka/apiron/compare/v2.6.1...v3.0.0
+[2.6.1]: https://github.com/ithaka/apiron/compare/v2.6.0...v2.6.1
+[2.6.0]: https://github.com/ithaka/apiron/compare/v2.5.0...v2.6.0
+[2.5.0]: https://github.com/ithaka/apiron/compare/v2.4.0...v2.5.0
+[2.4.0]: https://github.com/ithaka/apiron/compare/v2.3.0...v2.4.0
+[2.3.0]: https://github.com/ithaka/apiron/compare/v2.2.0...v2.3.0
+[2.2.0]: https://github.com/ithaka/apiron/compare/v2.1.0...v2.2.0
+[2.1.0]: https://github.com/ithaka/apiron/compare/2.0.0...v2.1.0
+[2.0.0]: https://github.com/ithaka/apiron/compare/v1.1.0...2.0.0
+[1.1.0]: https://github.com/ithaka/apiron/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/ithaka/apiron/releases/tag/v1.0.0
