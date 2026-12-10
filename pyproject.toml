@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apiron"
-version = "9.1.0"
+version = "9.2.0"
 description = "apiron helps you cook a tasty client for RESTful APIs. Just don't wash it with SOAP."
 authors = [
     { name = "Ithaka Harbors, Inc.", email = "opensource@ithaka.org" },
@@ -15,15 +15,16 @@ classifiers = [
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
     "License :: OSI Approved :: MIT License",
 ]
-license = { file = "LICENSE" }
+license-files = ["LICENSE"]
 dynamic = ["readme"]
 dependencies = [
     "requests>=2.11.1",
@@ -55,7 +56,7 @@ exclude = ["tests*"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
@@ -83,7 +84,7 @@ ignore = [
 ]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 warn_unused_configs = true
 show_error_context = true
 pretty = true
@@ -114,7 +115,7 @@ addopts = ["-ra", "--strict-markers", "--cov"]
 xfail_strict = true
 
 [tool.tox]
-envlist = ["py310", "py311", "py312", "py313"]
+env_list = ["py311", "py312", "py313", "py314", "py315"]
 isolated_build = true
 
 [tool.tox.env_run_base]
@@ -166,4 +167,4 @@ deps = [
 commands = [
     ["mypy", { replace = "posargs", default = ["src", "tests", "docs"], extend = true }],
 ]
-passenv = ["TERM"]
+pass_env = ["TERM"]

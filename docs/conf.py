@@ -14,7 +14,6 @@
 import datetime
 import importlib.metadata
 import sys
-from datetime import timezone
 from pathlib import Path
 
 REPO = Path.resolve(Path(__file__) / ".." / "..")
@@ -22,7 +21,7 @@ sys.path.insert(0, str(REPO))
 
 # -- Project information -----------------------------------------------------
 
-CURRENT_YEAR = datetime.datetime.now(tz=timezone.utc).year
+CURRENT_YEAR = datetime.datetime.now(tz=datetime.UTC).year
 ORG = "Ithaka Harbors, Inc."
 
 project = "apiron"
