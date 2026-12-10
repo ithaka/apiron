@@ -155,7 +155,7 @@ jobs:
           verbose: true
 
       - name: Publish distribution to GitHub release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             dist/apiron-*.whl
